@@ -1,0 +1,122 @@
+/* Inherits all .auth-page, .auth-bg, .auth-grid, .auth-left, .auth-right from Login.css */
+/* Import Login.css in Register.jsx or duplicate base styles */
+
+.register-benefits { margin-top: 36px; }
+.register-benefits-title {
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.benefit-icon {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c9a84c, #8a6b2a);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.register-testimonial {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.register-testimonial-stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 10px; letter-spacing: 2px; }
+.register-testimonial p {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.register-testimonial cite {
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-style: normal;
+}
+
+.register-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.auth-input.error { border-color: rgba(248,113,113,0.4); }
+.field-error {
+  display: block;
+  font-size: 0.7rem;
+  color: #f87171;
+  margin-top: 5px;
+}
+
+/* Password Strength */
+.password-strength {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+.strength-bars { display: flex; gap: 4px; }
+.strength-bar {
+  width: 32px; height: 3px;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+.strength-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+/* Terms Checkbox */
+.terms-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.terms-check.error .check-box { border-color: rgba(248,113,113,0.4); }
+.terms-check input[type="checkbox"] { display: none; }
+.check-box {
+  width: 18px; height: 18px;
+  border-radius: 3px;
+  border: 1px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  background: rgba(255,255,255,0.04);
+  margin-top: 1px;
+  transition: all 0.2s;
+}
+.terms-check input:checked + .check-box {
+  background: linear-gradient(135deg, #c9a84c, #8a6b2a);
+  border-color: transparent;
+}
+.terms-link {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+.terms-link:hover { color: var(--gold-light); }
+
+@media (max-width: 640px) {
+  .register-form-row { grid-template-columns: 1fr; }
+}
